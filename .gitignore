@@ -1,0 +1,8 @@
+build
+dist
+nbproject
+lib
+test
+build.xml
+manifest.mf
+StudentInsert.log
